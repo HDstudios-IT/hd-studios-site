@@ -1,0 +1,557 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d0d0d;
+    font-family:'Poppins', sans-serif;
+    color:white;
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    justify-content:space-between;
+    min-height:100vh;
+    padding-top:90px;
+}
+
+.logo{
+
+    width:220px;
+
+    border-radius:25px;
+
+    box-shadow:0 0 40px rgba(212,175,55,.35);
+
+    margin-bottom:30px;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+h1{
+
+    font-size:70px;
+
+    color:#D4AF37;
+
+}
+
+p{
+
+    font-size:24px;
+
+    color:#d0d0d0;
+
+    margin:20px;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.buttons a{
+
+    text-decoration:none;
+
+    color:white;
+
+    border:2px solid #D4AF37;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+}
+
+.buttons a:hover{
+
+    background:#D4AF37;
+
+    color:black;
+
+}
+nav{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 60px;
+
+    box-sizing:border-box;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(12px);
+
+    z-index:1000;
+
+}
+
+.nav-logo{
+
+    color:#D4AF37;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#D4AF37;
+
+}
+.services{
+
+    padding:120px 10%;
+
+    text-align:center;
+
+}
+
+.services h2{
+
+    font-size:50px;
+
+    color:#D4AF37;
+
+    margin-bottom:60px;
+
+}
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:#181818;
+
+    border:1px solid #D4AF37;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+    box-shadow:0 0 25px rgba(212,175,55,.4);
+
+    transform:translateY(-12px) scale(1.03);
+}
+
+.card h3{
+
+    color:#D4AF37;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    color:#ddd;
+
+}
+/* ===== Hakkımızda ===== */
+
+.about{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:80px;
+
+    padding:120px 10%;
+
+    flex-wrap:wrap;
+
+}
+
+.about-text{
+
+    flex:1;
+
+    max-width:600px;
+}
+
+.about-text h2{
+
+    color:#D4AF37;
+
+    font-size:50px;
+
+    margin-bottom:25px;
+
+}
+
+.about-text p{
+
+    line-height:1.8;
+
+    color:#d8d8d8;
+
+}
+
+.about-text ul{
+
+    margin-top:35px;
+
+    list-style:none;
+
+}
+
+.about-text li{
+
+    margin:18px 0;
+
+    font-size:20px;
+
+}
+
+.about-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.about-image img{
+
+    width:380px;
+
+    border-radius:30px;
+
+    box-shadow:0 0 40px rgba(212,175,55,.35);
+
+}
+/* ===== İletişim ===== */
+
+.contact{
+
+    padding:120px 10%;
+
+    text-align:center;
+
+}
+
+.contact h2{
+
+    color:#D4AF37;
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+}
+
+.contact p{
+
+    color:#ddd;
+
+}
+
+.contact-box{
+
+    margin-top:40px;
+
+    padding:40px;
+
+    border:1px solid #D4AF37;
+
+    border-radius:20px;
+
+    max-width:700px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    background:#181818;
+
+}
+/* ===== İstatistikler ===== */
+
+.stats{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    padding:120px 10%;
+
+}
+
+.stat{
+
+    width:220px;
+
+    background:#181818;
+
+    border:1px solid #D4AF37;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    height: 240px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transition:.3s;
+
+    
+}
+
+.stat:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px rgba(212,175,55,.4);
+
+}
+
+.stat h2{
+
+    color:#D4AF37;
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+}
+
+.stat p{
+
+    color:#ddd;
+
+}
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+/* ===== Projeler ===== */
+
+.projects{
+
+    padding:120px 10%;
+    text-align:center;
+
+}
+
+.projects h2{
+
+    color:#D4AF37;
+    font-size:50px;
+    margin-bottom:60px;
+
+}
+
+.project-grid{
+
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+
+}
+
+.project-card{
+
+    width:320px;
+    background:#181818;
+    border-radius:20px;
+    border:1px solid #D4AF37;
+    padding:35px;
+    transition:.3s;
+
+}
+.project-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 30px rgba(212,175,55,.4);
+
+}
+
+.project-card h3{
+
+    color:#D4AF37;
+    margin-bottom:20px;
+
+}
+
+.project-card p{
+
+    color:#ddd;
+
+}
+.contact-box a{
+
+    color:#D4AF37;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.contact-box a:hover{
+
+    text-decoration:underline;
+
+}
+/* ===== Yukarı Çık Butonu ===== */
+
+#topBtn{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#D4AF37;
+
+    color:#111;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    display:none;
+
+    transition:.3s;
+
+    box-shadow:0 0 20px rgba(212,175,55,.5);
+
+}
+
+#topBtn:hover{
+
+    transform:scale(1.1);
+
+}
+#typing{
+    color:white;
+    font-size:30px;
+    font-weight:600;
+    min-height:40px;
+    margin-top:20px;
+}
+
+#typing::after{
+    content:"|";
+    color:#D4AF37;
+    animation:blink .7s infinite;
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
